@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --font-sans: var(--app-font-sans);
+}
+
+:root {
+  --background: 222 47% 8%;
+  --foreground: 210 40% 95%;
+  --border: 217 33% 20%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 222 47% 8%;
+  --app-font-sans: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0a0a1a;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
